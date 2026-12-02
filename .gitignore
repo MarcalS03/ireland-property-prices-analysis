@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-data/raw/*.csv*:Zone.Identifier
+data/raw/*.csv
+*:Zone.Identifier
